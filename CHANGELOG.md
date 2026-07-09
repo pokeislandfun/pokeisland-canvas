@@ -7,6 +7,13 @@ Format follows [Keep a Changelog](https://keepachangelog.com/).
 ### Added
 - Screenshot placeholders in `docs/` for pre-launch captures.
 
+## [0.5.0]
+### Added
+- Login streak calendar: 7-day reward track on daily login (Day 7 = Ultra Ball), chain resets on a missed day, 🔥N streak chip on the island daily FAB.
+- Demo / attract mode (`?demo=1`): hands-off battle loop for kiosks and presentations — seeded guest roster, forced guest session, persistent "DEMO — auto-playing" badge.
+### Changed
+- Daily screen reworked around the streak strip; flat login reward replaced by the calendar track (server-authoritative for wallet accounts).
+
 ## [0.4.0] - 2026-07-06
 ### Added
 - Lazy-loaded feature scenes wired from island buildings (summon, dex, dungeon, arena).

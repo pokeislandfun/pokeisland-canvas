@@ -25,11 +25,30 @@ Ten seconds from a link to playing. That time-to-play is the whole funnel.
 
 | Screen | Role |
 |--------|------|
-| **The Island** (home) | The main menu. A walkable trainer; buildings open features; owned mons roam. |
+| **The Island** (home) | The main menu. A walkable trainer; buildings open features; owned mons roam. A 🔥N streak chip rides the daily FAB. |
 | **Summon Lab** | Gacha ceremony with posted odds and a live pity meter. |
 | **Arena** | Ladder, defense editor, 3 matchmaker opponents, live pool + verify-wallet link. |
 | **Battle** | ATB turn strip, type-colored skills, crits, SUPER! callouts. |
 | **Dex** (Poké Center) | 649-species library with rarity filters and silhouette unknowns. |
+| **Daily** | Login streak calendar (7-day track, Day 7 = Ultra Ball), quests, and dex milestones. |
+
+## Login streak calendar
+
+Daily login walks a 7-day reward track instead of paying a flat ball. Consecutive claims advance the chain — Poké Balls, gold, crystals — and Day 7 pays an **Ultra Ball** before the cycle repeats. Miss a day and the chain resets to Day 1. The living streak shows as a 🔥N chip on the island's daily FAB, so the cost of skipping a day is always visible.
+
+Guests are granted locally; wallet accounts receive the reward and the streak counter from the gateway (`/daily`), which stays authoritative.
+
+## Demo / attract mode
+
+Append `?demo=1` (or `#demo`) to the URL and the client boots straight into a hands-off spectator loop — built for kiosks, booths, and landing-page embeds:
+
+- Seeds a strong guest roster and cycles dungeon battles forever (battles are always-auto by design).
+- Forces a clean guest session, so it never touches a real account.
+- Shows a persistent **“▶ DEMO — auto-playing”** badge.
+
+```
+https://play.pokeisland.fun/?demo=1
+```
 
 ## The island is the menu
 
